@@ -2,8 +2,14 @@
 	"versao": 1,
 	"arquivos": {
 		"telas.devproto": {
-			"digitado": 1388573,
-			"recebidoAssinado": 0,
+			"digitado": 4716997,
+			"recebidoAssinado": 567,
+			"quarentena": 0,
+			"liberadoProfessor": 0
+		},
+		".vscode/settings.json": {
+			"digitado": 0,
+			"recebidoAssinado": 3,
 			"quarentena": 0,
 			"liberadoProfessor": 0
 		}
